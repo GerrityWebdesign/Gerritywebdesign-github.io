@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Connor Gerrity Web Design</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Overpass:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--sea:light-dark(#bfe3ee,#123544);--land:light-dark(#fbfbf2,#0d1c24);--ink:light-dark(#13242e,#eef4f2);--soft:light-dark(#4b5d66,#a9bcc4);--brown:light-dark(#a8551b,#e08a4f);--mag:light-dark(#d6127e,#ff4fa8);--card:light-dark(#ffffff,#132a35);--line:light-dark(#d9dccb,#24414e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--land);color:var(--ink);font:17px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.05;margin:0 0 .5em;font-weight:800}
+h1{font-size:clamp(34px,5.2vw,52px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:20px;line-height:1.2}
+a{color:inherit}
+.band{padding-block:clamp(32px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border-radius:10px;background:var(--mag);color:#fff;font-weight:800;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:2px solid var(--ink)}
+.btn:focus-visible,a:focus-visible{outline:3px solid var(--brown);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{display:flex;flex-wrap:wrap;gap:12px 24px;align-items:center;justify-content:space-between;padding:14px max(5vw,16px);background:var(--land);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}
+nav b{font-size:18px}nav b span{color:var(--mag)}
+nav div{display:flex;flex-wrap:wrap;gap:6px 20px;font-size:15px}
+nav div a{text-decoration:none;padding:10px 0}
+</style>
+<nav>
+  <b>Connor Gerrity <span>Web Design</span></b>
+  <div><a href="#prices">Prices</a><a href="#how">How it works</a><a href="#who">Who it's for</a><a href="#contact">Contact</a></div>
+</nav>
+
+<style>
+.hero{background:var(--sea);position:relative;overflow:hidden}
+.hero svg.topo{position:absolute;inset:0;width:100%;height:100%;opacity:.55}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center}
+.hero p.lead{font-size:19px;max-width:34em;color:var(--ink)}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.hero small{display:block;margin-top:16px;color:var(--soft);font-size:15px}
+.phone{justify-self:center;width:min(300px,80vw);aspect-ratio:9/18.5;background:#13242e;border-radius:38px;padding:12px;box-shadow:0 24px 0 -8px rgba(19,36,46,.18),18px 30px 40px rgba(19,36,46,.25);transform:rotate(3deg)}
+.screen{height:100%;border-radius:28px;overflow:hidden;background:#fbfbf2;color:#13242e;display:flex;flex-direction:column;font-size:13px}
+.screen .top{background:linear-gradient(160deg,#2f6b3a,#4f8f4a);color:#fff;padding:26px 16px 18px}
+.screen .top b{display:block;font-size:20px;line-height:1.1;margin-bottom:6px}
+.screen .stars{color:#ffd36b;letter-spacing:2px}
+.screen .call{margin:14px 16px;background:#d6127e;color:#fff;text-align:center;border-radius:8px;padding:11px;font-weight:800}
+.screen ul{list-style:none;margin:0 16px;padding:0;display:grid;gap:8px}
+.screen li{background:#fff;border:1px solid #e3e6d6;border-radius:8px;padding:9px 10px}
+.screen .map{margin:12px 16px 16px;flex:1;border-radius:8px;background:repeating-linear-gradient(35deg,#e6eedc 0 14px,#dfe9d2 14px 28px);position:relative}
+.screen .map::after{content:"";position:absolute;left:46%;top:38%;width:16px;height:16px;border-radius:50% 50% 50% 0;background:#d6127e;transform:rotate(-45deg)}
+.tag{display:block;text-align:center;margin-top:14px;font-size:13px;color:var(--soft)}
+@media(max-width:760px){.hero .wrap{grid-template-columns:1fr}.phone{transform:none;width:min(260px,72vw)}}
+</style>
+<header class="hero band">
+  <svg class="topo" viewBox="0 0 1200 600" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#a8551b" stroke-width="1.4">
+    <path d="M-50 480C150 420 260 520 430 470S720 360 880 410 1120 520 1260 470"/>
+    <path d="M-50 420C140 360 280 460 440 410S700 300 870 350 1120 460 1260 410"/>
+    <path d="M-50 360C160 300 290 400 450 350S690 240 860 290 1110 400 1260 350"/>
+    <path d="M-50 300C170 240 300 340 460 290S680 180 850 230 1100 340 1260 290"/>
+    <path d="M-50 240C180 180 310 280 470 230S670 120 840 170 1090 280 1260 230"/>
+    <path d="M-50 180C190 120 320 220 480 170S660 60 830 110 1080 220 1260 170"/>
+    <path d="M-50 120C200 60 330 160 490 110S650 0 820 50 1070 160 1260 110"/>
+  </svg>
+  <div class="wrap">
+    <div>
+      <h1>Websites for DFW service businesses, at a flat price.</h1>
+      <p class="lead">I build clean, mobile-friendly websites for landscapers, lawn care, pressure washing, cleaning and handyman companies. Your services, your photos, your reviews and a big call button. You see it before you pay the second half.</p>
+      <div class="ctas">
+        <a class="btn" href="tel:+16822604489">Call or text 682-260-4489</a>
+        <a class="btn alt" href="#prices">See prices</a>
+      </div>
+      <small>Connor Gerrity, Southlake, Texas. Serving the DFW area.</small>
+    </div>
+    <div>
+      <div class="phone" role="img" aria-label="Phone showing a sample one-page site for a lawn care company">
+        <div class="screen">
+          <div class="top"><b>Oak Ridge Lawn Care</b><span class="stars">★★★★★</span> 48 reviews<br>Mowing · Beds · Sod · Leaf cleanup</div>
+          <div class="call">Call for a free quote</div>
+          <ul><li><b>Weekly mowing</b> · edging and blowing</li><li><b>Flower beds</b> · mulch and weeding</li><li><b>Sod install</b> · front and back yards</li></ul>
+          <div class="map"></div>
+        </div>
+      </div>
+      <span class="tag">Sample site for a made-up company</span>
+    </div>
+  </div>
+</header>
+
+<style>
+#prices .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:16px;margin-top:24px}
+.price{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.price.main{border:2px solid var(--mag)}
+.price .amt{font-size:44px;font-weight:800;line-height:1;margin:6px 0 10px}
+.price .amt small{font-size:16px;font-weight:600;color:var(--soft)}
+.price p{margin:0;color:var(--soft);font-size:16px}
+.terms{margin-top:22px;font-size:16px;color:var(--soft)}
+.terms b{color:var(--ink)}
+</style>
+<section id="prices" class="band">
+  <div class="wrap">
+    <h2>Flat prices. No surprises.</h2>
+    <p>Half up front, half once you've seen the site and you're happy with it. You own it.</p>
+    <div class="grid" id="priceGrid"></div>
+    <p class="terms"><b>Pay by invoice</b> through Square: card or bank. Need something bigger, like several pages or online booking? Call and I'll quote it flat before any work starts.</p>
+  </div>
+</section>
+
+<style>
+#how{background:var(--card);border-block:1px solid var(--line)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:24px;margin-top:24px;counter-reset:s}
+.step{position:relative;padding-top:58px}
+.step::before{counter-increment:s;content:counter(s);position:absolute;top:0;left:0;width:44px;height:44px;border-radius:50%;background:var(--sea);color:var(--ink);display:grid;place-items:center;font-weight:800;font-size:20px;border:2px solid var(--brown)}
+.step p{margin:0;color:var(--soft);font-size:16px}
+</style>
+<section id="how" class="band">
+  <div class="wrap">
+    <h2>From first call to live site in about 3 days.</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<style>
+#who .row{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+#who .row span{background:var(--sea);border:1px solid var(--line);padding:10px 16px;border-radius:999px;font-weight:600}
+#who .two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:32px;margin-top:32px}
+#who ul{margin:0;padding-left:1.1em;color:var(--soft)}
+#who li{margin-bottom:6px}
+</style>
+<section id="who" class="band">
+  <div class="wrap">
+    <h2>Built for local crews who get work by word of mouth.</h2>
+    <div class="row" id="trades"></div>
+    <div class="two">
+      <div><h3>What every site includes</h3><ul id="incl"></ul></div>
+      <div><h3>Why a site matters if you're already busy</h3><p style="color:var(--soft);margin:0">When a neighbor recommends you, the next thing that person does is search your name. A clean site with your services, photos and reviews backs up what your customers already say about you, and gives them one tap to call.</p></div>
+    </div>
+  </div>
+</section>
+
+<style>
+#contact{background:var(--ink);color:var(--land)}
+#contact .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+#contact p{color:var(--land);opacity:.85}
+#contact .big{font-size:clamp(26px,4vw,40px);font-weight:800;line-height:1.1;margin:0 0 6px}
+#contact .btn{background:var(--mag)}
+#contact .btn.alt{color:var(--land);border-color:var(--land)}
+@media(max-width:760px){#contact .wrap{grid-template-columns:1fr}}
+footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between}
+</style>
+<section id="contact" class="band">
+  <div class="wrap">
+    <div>
+      <h2>Want to see what yours would look like?</h2>
+      <p>Call or text and tell me your business name. If you like the idea, I'll put together a preview before you pay anything beyond the deposit, and you decide from there.</p>
+    </div>
+    <div>
+      <p class="big">682-260-4489</p>
+      <p class="big" style="font-size:clamp(18px,2.6vw,24px);overflow-wrap:anywhere">gerrity.webdesign@gmail.com</p>
+      <div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:16px">
+        <a class="btn" href="tel:+16822604489">Call now</a>
+        <a class="btn alt" href="mailto:gerrity.webdesign@gmail.com">Email me</a>
+      </div>
+    </div>
+  </div>
+</section>
+<footer><span>Connor Gerrity Web Design · DFW area, Texas</span><span>Usually replies the same day</span></footer>
+
+<script>
+{
+const prices=[
+ {n:"One-page site",a:"$200",d:"For businesses with no website yet. Services, photos, reviews, service area, map and a call button. Live in about 3 days.",m:1},
+ {n:"Refresh",a:"$300",d:"For an outdated site. Rebuild up to 4 pages with cleaned-up wording and a contact form. About 5 days."},
+ {n:"Quick fix",a:"$100",d:"Fix specific problems on the site you already have: placeholder text, missing phone or quote button, dead links. About 2 days."},
+ {n:"Care plan",a:"$40",s:"/ month",d:"Optional. Small edits, a hosting check, fixes within 2 days, and one Google Business Profile post or photo update each month."}
+];
+document.getElementById('priceGrid').innerHTML=prices.map(p=>`<div class="price${p.m?' main':''}"><h3>${p.n}</h3><div class="amt">${p.a}${p.s?` <small>${p.s}</small>`:''}</div><p>${p.d}</p></div>`).join('');
+const steps=[
+ ["Quick call","Tell me what you do, where you work and what you want people to know. About 10 minutes."],
+ ["Deposit","I send a Square invoice for half. Work starts once it's paid."],
+ ["Send photos","5 to 10 job photos, your logo if you have one, and your service list. A text works."],
+ ["Preview, then live","You see the finished site, ask for changes, then pay the second half and it goes live."]
+];
+document.getElementById('steps').innerHTML=steps.map(s=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join('');
+document.getElementById('trades').innerHTML=["Landscaping","Lawn care","Pressure washing","House cleaning","Handyman","Fencing and staining","Car detailing"].map(t=>`<span>${t}</span>`).join('');
+document.getElementById('incl').innerHTML=["Works on phones first, where most people search","Big tap-to-call button and quote request","Your services, service area and hours","Your best Google reviews, shown with permission","Job photo gallery","A page Google can read, with your business name and city"].map(t=>`<li>${t}</li>`).join('');
+}
+</script>
+</body>
+</html>
